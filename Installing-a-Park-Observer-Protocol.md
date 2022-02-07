@@ -11,7 +11,10 @@ Drag or navigate to your obprot. Ensure it appears in the list of Park Observer 
 Click Sync.
 
 ## Test the new obsprot
-Open Park Observer 2.0 (PO2)e
+Ensure that Location Services is enabled on the target ipad.
+Open Park Observer 2.0 (PO2)
 Tap the circle thingie in the upper left corner.
 The new obsprot should appear under Protocols: Create a new survey.
+Exit PO2.
+
 
